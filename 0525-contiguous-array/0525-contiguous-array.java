@@ -10,7 +10,7 @@ class Solution {
         }else{
             sum += 1 ;
         }
-
+       
         if(map.containsKey(sum)){
             maxLength = Math.max(maxLength , i - map.get(sum)) ;
         }else{
